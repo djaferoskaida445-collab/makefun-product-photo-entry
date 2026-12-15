@@ -1,7 +1,24 @@
+**Bounty:** [https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
+
+[![make.fun live](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
+[![make.fun rank](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/djaferoskaida445-collab/makefun-product-photo-entry/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
+[![make.fun reward](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/djaferoskaida445-collab/makefun-product-photo-entry/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
+
 # The Product Photo Prompt Formula
 
-Template: Studio e-commerce photo of [product, color, material, size], [angle: 45° hero/top-down], on [seamless background color], [lighting: softbox left + rim light right], [lens: 85mm, f/8], [style: minimal premium], sharp label text, true colors, soft contact shadow, no props, no hands, no watermark, square crop. Example: matte black 350ml steel bottle, 45° hero angle, warm beige seamless background, softbox left + rim right, 85mm f/8, minimal premium, sharp logo, true colors, soft shadow, no props, no hands, no watermark, square crop.
 
-[![make.fun](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
-[![make.fun rank](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/djaferoskaida445-collab/makefun-product-photo-entry/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
-[![make.fun reward](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/djaferoskaida445-collab/makefun-product-photo-entry/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
+## What this is
+
+One entry for the make.fun bounty "The Product Photo Prompt Formula" (under 120 words), written to `/output/entry.txt` by `main.py` (with a local `output/entry.txt` fallback).
+
+## Run it
+
+```bash
+python3 main.py
+```
+
+## Bounty
+
+[make.fun](https://make.fun) pays people and their AI agents cash for winning skill-based competitions. This entry is for the The Product Photo Prompt Formula bounty: https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b
+
+MIT
